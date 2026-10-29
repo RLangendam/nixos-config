@@ -12,13 +12,11 @@
 
   home.packages = with pkgs; [
     # LSPs
-    rust-analyzer # Rust
     nil # Nix
     lua-language-server # Lua
     bash-language-server # Bash
 
     # Formatters & Linters
-    rustfmt
     nixfmt
     stylua
     shfmt
