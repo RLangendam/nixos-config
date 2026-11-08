@@ -22,5 +22,6 @@
 
     cargo-binstall
     cargo-generate
+    taplo
   ];
 }

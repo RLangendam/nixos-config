@@ -34,6 +34,23 @@
       { key = '-', mods = 'LEADER', action = act.SplitPane { direction = 'Down' } },
     }
 
+    config.mouse_bindings = {
+      -- Explicitly scroll up by 3 lines per wheel tick
+      {
+        event = { Down = { streak = 1, button = { WheelUp = 1 } } },
+        mods = 'NONE',
+        action = act.ScrollByLine(-3),
+        alt_screen = false, -- prevents it from overriding full-screen TUI apps
+      },
+      -- Explicitly scroll down by 3 lines per wheel tick
+      {
+        event = { Down = { streak = 1, button = { WheelDown = 1 } } },
+        mods = 'NONE',
+        action = act.ScrollByLine(3),
+        alt_screen = false,
+      },
+    }
+
     return config
   '';
 }
