@@ -30,7 +30,7 @@
     blender-bin.packages.${pkgs.stdenv.hostPlatform.system}.default
     mpv
     ffmpeg
-    vesktop # discord alternative
+    # vesktop # discord alternative
     inkscape
     gimp-with-plugins
     vlc
@@ -117,6 +117,7 @@
     "moe.launcher.an-anime-game-launcher"
     "com.github.unrud.VideoDownloader"
     "com.usebottles.bottles"
+    "dev.vencord.Vesktop"
   ];
 
   programs.firefox.enable = true;
