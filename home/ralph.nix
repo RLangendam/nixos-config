@@ -41,7 +41,7 @@
     tiled
     bash-language-server
     # pkgs.affinity-v3
-    brave
+    # brave
     pika-backup
     digikam
     evince
@@ -105,6 +105,7 @@
     kdePackages.k3b
     freerdp
     remmina
+    vscodium
   ];
 
   services.gpg-agent = {
@@ -119,10 +120,10 @@
   ];
 
   programs.firefox.enable = true;
-  programs.vscode = {
-    enable = true;
-    package = pkgs.vscode-fhs;
-  };
+  # programs.vscode = {
+  #   enable = true;
+  #   package = pkgs.vscode-fhs;
+  # };
 
   xdg.mimeApps.defaultApplications = lib.mkForce {
     "image/svg+xml" = [ "org.inkscape.Inkscape.desktop" ];
